@@ -68,6 +68,7 @@ Config files:
 
 # Hyde file structure:
 
+```
 * Scripts/
 *     extra/
 *         custom_flat.lst # OK, contains flatpak packages to install, updated
@@ -233,3 +234,4 @@ Config files:
 *     .p10k.zsh
 *     .zshenv
 *     .zshrc # OK, use for zsh override config
+```
