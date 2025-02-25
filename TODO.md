@@ -5,8 +5,8 @@
     - [X] get power menu to show with keybind
     - [X] add to all styles
 - [X] remove waybar blur, make it fully transparent
-    # problem: in .config/hypr/themes/theme.conf blur is always reset with new theme
-    # temporary fix: unset layerrule in ~/.config/hypr/windowrules.conf
+    problem: in .config/hypr/themes/theme.conf blur is always reset with new theme
+    temporary fix: unset layerrule in ~/.config/hypr/windowrules.conf
 - [X] Choose packages (not) to install
     - [X] add package list from own dotfiles
 - [X] replace wlogout in waybar power menu with rofi power mode
