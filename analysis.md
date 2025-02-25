@@ -70,7 +70,7 @@ Config files:
     hyprland.conf # env variables
 ```
 
-# Hyde file structure:
+# Hyde file structure
 
 ```
 * Scripts/
