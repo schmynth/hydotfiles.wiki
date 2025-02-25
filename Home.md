@@ -1,5 +1,5 @@
 Welcome to the hydotfiles wiki!
 
-[analysis](analysis.md)
+[analysis](analysis)
 [To Do](TODO.md)
 [testpageLALALA](wiki-testpage.md)
