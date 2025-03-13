@@ -10,7 +10,8 @@ This is my fork of the HyDE dotfiles for hyprland. In this file I try to analyze
 
 Boilerplate file: ```~/.local/share/hyde/hyprland.conf```\
 Override file: ```~/.config/hypr/hyde.conf```\
-User files:\ ```~/.config/hypr/keybindings.conf```\
+User files:\
+```~/.config/hypr/keybindings.conf```\
 ```~/.config/hypr/userprefs.conf```\
 ```~/.config/hypr/windowrules.conf```\
 ```~/.config/hypr/monitors.conf```\
