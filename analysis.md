@@ -19,7 +19,9 @@ User files:\
 ```~/.config/hypr/userprefs.conf```\
 ```~/.config/hypr/windowrules.conf```\
 ```~/.config/hypr/monitors.conf```\
-self explanatory
+self explanatory\
+\
+More info in ```~/.config/hypr/hyprland.conf```
 
 ## Themes
 
@@ -50,10 +52,6 @@ You should combine a XCURSOR and HYPRCURSOR theme by taking the xcursor theme an
         index.theme
 ```
 
-## Hyprland
-
-General override config files are located in ```~/.config/hypr/``` as usual. These override the boilerplate files in ```~/.local/share/hyde/``` 
-More info in ```~/.config/hypr/hyprland.conf```
 
 ### Hyprlock
 
