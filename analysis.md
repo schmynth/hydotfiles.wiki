@@ -8,9 +8,9 @@ This is my fork of the HyDE dotfiles for hyprland. In this file I try to analyze
 
 ### Hyprland
 
-Boilerplate path: ```~/.local/share/hyde/hyprland.conf
-Override path: ```~/.config/hypr/hyde.conf
-User path: ```~/.config/hypr/keybindings.conf
+Boilerplate path: ```~/.local/share/hyde/hyprland.conf```
+Override path: ```~/.config/hypr/hyde.conf```
+User path: ```~/.config/hypr/keybindings.conf```
 ```~/.config/hypr/userprefs.conf```
 ```~/.config/hypr/windowrules.conf```
 ```~/.config/hypr/monitors.conf```
