@@ -30,6 +30,7 @@ You can also change opacity there directly, however that also applies to the fon
 
 To change the border width, edit ```~/.local/lib/hyde/wbarstylegen.sh```. Border width is defined in export waybar_border_width=x
 
+To change font size you can hardcode fontsize to export in wbarstylegen.sh
 
 ### Cursor
 
