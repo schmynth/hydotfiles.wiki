@@ -18,7 +18,8 @@ User files:\
 ```~/.config/hypr/keybindings.conf```\
 ```~/.config/hypr/userprefs.conf```\
 ```~/.config/hypr/windowrules.conf```\
-```~/.config/hypr/monitors.conf```
+```~/.config/hypr/monitors.conf```\
+self explanatory
 
 ## Themes
 
