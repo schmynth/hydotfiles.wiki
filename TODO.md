@@ -22,6 +22,5 @@
 - [X] find out how to read the log -> in ~/.cache/hyde
     - [ ] do an install and resolve errors and warnings
     - [ ] fix packages (coolercontrol, renoise)
-- [X] merge package list branch
 
-- [ ] final test in fresh VM
+- [ ] change waybar volume module to slider instead of just percentage
