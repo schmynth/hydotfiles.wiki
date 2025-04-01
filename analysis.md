@@ -59,6 +59,17 @@ Make your own hyprlock layout and put it in
 
     ~/.config/hypr/hyprlock/
 
+### Rofi menus
+
+HyDE uses rofi for a variety of purposes including:
+
+- wallpaper selection
+- theme selection
+- power menu (schmynth)
+- game launcher
+
+The styles for these rofi launcher(s) can be edited in ```~/.local/share/rofi/themes```.
+
 ## zsh
 
 Put your zsh aliases and keybinds in ```~/.zshrc```
