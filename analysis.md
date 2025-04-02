@@ -27,6 +27,8 @@ More info in ```~/.config/hypr/hyprland.conf```
 
 The themes are sourced from project HyDE github repo. They are cloned to ```~/.config/hyde/themes```Tweaks to themes can be applied here, f.e. background color of waybar (transparent for edge runner etc...)
 
+When the theme is changed, ```${scrDir}/wallbash.sh``` is executed. That invokes the scripts specified in the .dcol template files in ```~/.local/share/hyde/wallbash/theme```. For example: waybar.dcol tells wallbash to run wbarconfgen.sh.
+
 ### Wallpapers
 
 Wallpapers are stored in ```.config/hyde/themes/[theme name]/wallpapers``` on a per theme basis. Drop your wallpapers where you think fit.
@@ -47,7 +49,8 @@ Steps to implement it:
 - ```cd ~/.local/share/hyde/wallbash/theme && cp waybar.dcol nwg-dock.dcol``` and delete the script after the pipe.
 - Copy the theme.css from ```~/.config/waybar``` to ```~/.config/nwg-dock-hyprland```
 - change the path to config file in first line of nwg-dock.dcol to match that file.
-uses the same template for nwg-dock.
+- make directory named theme and copy the style.css (!) into it. Change dynamic values to variables so that you can envsubst them in a script. 
+- write a script that generates the style.css in the root config folder of nwg-dock by envsubsting the style.css in theme sub folder.
 
 ### Cursor
 
