@@ -46,12 +46,15 @@ To change font size you can hardcode fontsize to export in ```wbarstylegen.sh```
 
 This is not part of the original hyde repo.
 Steps to implement it:
+- add ```nwg-dock-hyprland``` to packages to install (extra repo)
+- add ```$start.DOCK=nwg-dock-hyprland -x -i 32``` to launch (start) section in ```~/.local/share/hyde/hyprland.conf```
+- add ```exec-once = $start.DOCK``` to launch (exec-once) section in ```~/.local/share/hyde/hyprland.conf```
 - ```cd ~/.local/share/hyde/wallbash/theme && cp waybar.dcol nwg-dock.dcol``` and delete the script after the pipe.
 - Copy the theme.css from ```~/.config/waybar``` to ```~/.config/nwg-dock-hyprland```
 - change the path to config file in first line of nwg-dock.dcol to match that file.
 - make directory named theme and copy the style.css (!) into it. Change dynamic values to variables so that you can envsubst them in a script. 
 - write a script that generates the style.css in the root config folder of nwg-dock by envsubsting the style.css in theme sub folder.
-
+- add that script to the .dcol template file for nwg-dock
 ### Cursor
 
 Change the cursor in ```~/.local/share/hyde/hyprland.conf``` under CURSOR
