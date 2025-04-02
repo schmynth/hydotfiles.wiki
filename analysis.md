@@ -40,6 +40,15 @@ To change the border width, edit ```~/.local/lib/hyde/wbarstylegen.sh```. Border
 
 To change font size you can hardcode fontsize to export in ```wbarstylegen.sh```
 
+### nwg-dock (schmynth)
+
+This is not part of the original hyde repo.
+Steps to implement it:
+- ```cd ~/.local/share/hyde/wallbash/theme && cp waybar.dcol nwg-dock.dcol``` and delete the script after the pipe.
+- Copy the theme.css from ```~/.config/waybar``` to ```~/.config/nwg-dock-hyprland```
+- change the path to config file in first line of nwg-dock.dcol to match that file.
+uses the same template for nwg-dock.
+
 ### Cursor
 
 Change the cursor in ```~/.local/share/hyde/hyprland.conf``` under CURSOR
