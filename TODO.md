@@ -24,5 +24,5 @@
     - [ ] fix packages (coolercontrol, renoise)
 - [ ] add pulseaudio slider to waybar
 - [ ] clean up config files, env variables, structure etc
-
+    - [ ] put ```install_scripts/*.lst``` files in their own directory ("lists" or sth)
 - [ ] change waybar volume module to slider instead of just percentage
