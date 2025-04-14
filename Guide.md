@@ -94,6 +94,10 @@ HyDE uses rofi for a variety of purposes including:
 
 The styles for these rofi launcher(s) can be edited in ```~/.local/share/rofi/themes```.
 
+### dunst
+
+The notification demon used in hyde is dunst. It can be configured in ```~/.config/dunst/dunst.conf```. The icons used are in ```~/.local/share/icons/Wallbash-Icon/media/```
+
 ## zsh
 
 Put your zsh aliases and keybinds in ```~/.zshrc```
@@ -122,6 +126,140 @@ Config files:
 ```
 
 # Hyde file structure
+.
+├── dotfiles
+├── hydotfiles.wiki
+│   ├── COMMIT_MESSAGE_GUIDELINES.md
+│   ├── Guide.md
+│   ├── Home.md
+│   ├── Hyprdots-to-HyDE.md
+│   ├── KEYBINDINGS.md
+│   ├── TODO.md
+│   └── wiki-testpage.md
+├── install_scripts
+│   ├── extra
+│   │   ├── install_fpk.sh
+│   │   ├── restore_app.sh
+│   │   └── restore_lnk.sh
+│   ├── global_fn.sh # general functions needed by most scripts (logging, variables etc.)
+│   ├── install_aur.sh # install aur helper
+│   ├── install_pkg.sh # install packages
+│   ├── install_plugins.sh # install hyprland plugins (hyprpm)
+│   ├── install_pre.sh # pre install jobs
+│   ├── install_pst.sh # post install jobs (sddm, zsh, dolphin, flatpak installation)
+│   ├── install.sh # main install script
+│   ├── lists
+│   │   ├── flatpak.lst # list of flatpaks to install
+│   │   ├── packages.lst # list of packages to install
+│   │   ├── restore_cfg.psv # list of dotfiles to install
+│   │   ├── restore_fnt.lst # list of fonts to install
+│   │   ├── restore_zsh.lst # zsh config to install
+│   │   ├── system_ctl.lst # system packages to install
+│   │   └── themepatcher.lst # theme list to install
+│   ├── pretty_print.sh
+│   ├── realtime-audio.sh # script to apply realtime optimizations as per arch wiki, not in original HyDE
+│   ├── restore_cfg.sh # script to install dotfiles (hyde)
+│   ├── restore_fnt.sh # install fonts
+│   ├── restore_shl.sh # install zsh config
+│   ├── restore_thm.sh # install themes
+│   ├── themepatcher.sh # patch themes
+│   └── uninstall.sh # uninstall
+├── LICENSE
+├── README.md
+├── Source
+│   ├── arcs
+│   │   ├── Cursor_BibataIce.tar.gz
+│   │   ├── Cursor_RosePine.tar.gz
+│   │   ├── Font_CascadiaCove.tar.gz
+│   │   ├── Font_JetBrainsMono.tar.gz
+│   │   ├── Font_MapleNerd.tar.gz
+│   │   ├── Font_MaterialDesign.tar.gz
+│   │   ├── Font_MononokiNerd.tar.gz
+│   │   ├── Font_NotoSansCJK.tar.gz
+│   │   ├── Gtk_Wallbash.tar.gz
+│   │   ├── Icon_Wallbash.tar.gz
+│   │   ├── Sddm_Candy.tar.gz
+│   │   ├── Sddm_Corners.tar.gz
+│   │   ├── Spotify_Sleek.tar.gz
+│   │   └── Steam_Metro.tar.gz
+│   ├── assets
+│   │   ├── archlinux.png
+│   │   ├── arch.png
+│   │   ├── cachyos.png
+│   │   ├── endeavouros.png
+│   │   ├── game_launch_1.png
+│   │   ├── game_launch_2.png
+│   │   ├── game_launch_3.png
+│   │   ├── game_launch_4.png
+│   │   ├── game_launch_5.png
+│   │   ├── garuda.png
+│   │   ├── hyde_banner.png
+│   │   ├── hyde.png -> ./hyde.png
+│   │   ├── hyprdots_arch.png
+│   │   ├── hyprdots_banner.png
+│   │   ├── hyprdots_logo.png
+│   │   ├── nixos.png
+│   │   ├── notif_action_sel.png
+│   │   ├── rofi_style_10.png
+│   │   ├── rofi_style_11.png
+│   │   ├── rofi_style_12.png
+│   │   ├── rofi_style_1.png
+│   │   ├── rofi_style_2.png
+│   │   ├── rofi_style_3.png
+│   │   ├── rofi_style_4.png
+│   │   ├── rofi_style_5.png
+│   │   ├── rofi_style_6.png
+│   │   ├── rofi_style_7.png
+│   │   ├── rofi_style_8.png
+│   │   ├── rofi_style_9.png
+│   │   ├── rofi_style_sel.png
+│   │   ├── showcase_1.png
+│   │   ├── showcase_2.png
+│   │   ├── showcase_3.png
+│   │   ├── showcase_4.png
+│   │   ├── theme_cedge_1.png
+│   │   ├── theme_cedge_2.png
+│   │   ├── theme_decay_1.png
+│   │   ├── theme_decay_2.png
+│   │   ├── theme_frosted_1.png
+│   │   ├── theme_frosted_2.png
+│   │   ├── theme_graph_1.png
+│   │   ├── theme_graph_2.png
+│   │   ├── theme_gruvbox_1.png
+│   │   ├── theme_gruvbox_2.png
+│   │   ├── theme_latte_1.png
+│   │   ├── theme_latte_2.png
+│   │   ├── theme_maura_1.png
+│   │   ├── theme_maura_2.png
+│   │   ├── theme_mocha_1.png
+│   │   ├── theme_mocha_2.png
+│   │   ├── theme_rosine_1.png
+│   │   ├── theme_rosine_2.png
+│   │   ├── theme_select_1.png
+│   │   ├── theme_select_2.png
+│   │   ├── theme_tokyo_1.png
+│   │   ├── theme_tokyo_2.png
+│   │   ├── walls_select.png
+│   │   ├── wb_mode_sel.png
+│   │   ├── wlog_style_1.png
+│   │   ├── wlog_style_2.png
+│   │   └── yt_playlist.png
+│   ├── docs
+│   │   ├── COMMIT_MESSAGE_GUIDELINES.de.md
+│   │   ├── CONTRIBUTING.de.md
+│   │   ├── KEYBINDINGS.de.md
+│   │   ├── KEYBINDINGS.es.md
+│   │   ├── KEYBINDINGS.zh.md
+│   │   ├── README.de.md
+│   │   ├── README.es.md
+│   │   └── README.zh.md
+│   └── misc
+│       ├── nightTab_backdrop.jpg
+│       ├── nightTab_config.json
+│       └── tittu.face.icon
+└── structure
+
+11 directories, 121 files
 
 ```
 * Scripts/
