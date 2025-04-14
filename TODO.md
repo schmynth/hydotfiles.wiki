@@ -26,3 +26,4 @@
 - [ ] clean up config files, env variables, structure etc
     - [ ] put ```install_scripts/*.lst``` files in their own directory ("lists" or sth)
 - [ ] change waybar volume module to slider instead of just percentage
+- [ ] update README.md to reflect my repo, not the ProjectHyDE one
