@@ -1,4 +1,4 @@
 Welcome to the hydotfiles wiki!
 
-[analysis](analysis)\
+[Guide](Guide)\
 [To Do](TODO)\
