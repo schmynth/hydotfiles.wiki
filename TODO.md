@@ -22,8 +22,14 @@
 - [X] find out how to read the log -> in ~/.cache/hyde
     - [ ] do an install and resolve errors and warnings
     - [ ] fix packages (coolercontrol, renoise)
-- [ ] add pulseaudio slider to waybar
+- [X] add pulseaudio slider to waybar
 - [ ] clean up config files, env variables, structure etc
-    - [ ] put ```install_scripts/*.lst``` files in their own directory ("lists" or sth)
-- [ ] change waybar volume module to slider instead of just percentage
-- [ ] update README.md to reflect my repo, not the ProjectHyDE one
+    - [X] put ```install_scripts/*.lst``` files in their own directory ("lists" or sth)
+- [X] change waybar volume module to slider instead of just percentage
+
+- [X] update README.md to reflect my repo, not the ProjectHyDE one
+    - [ ] populate it
+
+## realtime_audio.sh
+
+- [ ] add service for pipewire quantum and fs settings similar to max-user-watches
