@@ -35,7 +35,11 @@ Wallpapers are stored in ```.config/hyde/themes/[theme name]/wallpapers``` on a 
 
 ### sddm
 
+The general theme is the [sddm-astronaut-theme](https://github.com/Keyitdev/sddm-astronaut-theme), which will be installed by the install script (```install.sh -> install_pst.sh```).
+This is different from the original Project HyDE.
+
 To change your users avatar image in sddm, place your image in ```/var/lib/AccountsService/icons/``` and rename it so the filename matches your username (no extension).
+
 
 ### waybar
 
