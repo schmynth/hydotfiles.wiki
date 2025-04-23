@@ -30,6 +30,8 @@
 - [X] update README.md to reflect my repo, not the ProjectHyDE one
     - [ ] populate it
 
+- [ ] clean up and make logs uniform (printing format)
+
 ## realtime_audio.sh
 
-- [ ] add service for pipewire quantum and fs settings similar to max-user-watches
+- [X] add service for pipewire quantum and fs settings similar to max-user-watches
