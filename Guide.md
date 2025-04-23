@@ -1,6 +1,6 @@
 # My fork of HyDE
 
-This is my fork of the HyDE dotfiles for hyprland. In this file I try to analyze what HyDE does and if it is safe to use. Also this file serves as a guide to customize HyDE to my/your liking.
+This is my fork of the HyDE dotfiles for hyprland. This file tries to explain how HyDE works as well as how to customize it.
 
 # Config Guide
 
