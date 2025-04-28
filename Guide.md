@@ -2,6 +2,13 @@
 
 This is my fork of the HyDE dotfiles for hyprland. This file tries to explain how HyDE works as well as how to customize it.
 
+## Log guideline
+
+```print_log -sec "SectionName" type (-info, -err, -warn)```
+
+white when just printing info
+blue when doing something
+
 # Config Guide
 
 ## Config Files
