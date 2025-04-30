@@ -35,3 +35,8 @@
 ## realtime_audio.sh
 
 - [X] add service for pipewire quantum and fs settings similar to max-user-watches
+
+## theme files 
+
+- [ ] add the themes as archives
+- [ ] repackage the themes after chmod -x'ing all the files (as they dont need to be executable)
