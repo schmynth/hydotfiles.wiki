@@ -44,3 +44,9 @@
 ## sddm
 
 - [ ] install script: handle error Failed to enable unit systemctl enable
+
+## maintenance script
+
+- [ ] add maintenance script to lib/hyde/
+- [ ] add logging to it
+
