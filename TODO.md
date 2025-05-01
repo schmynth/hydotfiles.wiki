@@ -40,3 +40,7 @@
 
 - [ ] add the themes as archives
 - [ ] repackage the themes after chmod -x'ing all the files (as they dont need to be executable)
+
+## sddm
+
+- [ ] install script: handle error Failed to enable unit systemctl enable
