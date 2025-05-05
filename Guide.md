@@ -32,7 +32,7 @@ More info in ```~/.config/hypr/hyprland.conf```
 
 ## Themes
 
-The themes are sourced from project HyDE github repo. They are cloned to ```~/.config/hyde/themes```Tweaks to themes can be applied here, f.e. background color of waybar (transparent for edge runner etc...)
+The themes are sourced from project HyDE github repo. They are cloned to ```~/.config/hyde/themes```Tweaks to themes can be applied here, f.e. background color of waybar (```bar-bg``` in line 2 in```waybar.theme```)
 
 When the theme is changed, ```${scrDir}/wallbash.sh``` is executed. That invokes the scripts specified in the .dcol template files in ```~/.local/share/hyde/wallbash/theme```. For example: waybar.dcol tells wallbash to run wbarconfgen.sh.
 
