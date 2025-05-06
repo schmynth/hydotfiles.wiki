@@ -20,8 +20,6 @@
 - [X] analyze install.sh script
     - script is safe
 - [X] find out how to read the log -> in ~/.cache/hyde
-    - [ ] do an install and resolve errors and warnings
-    - [ ] fix packages (coolercontrol, renoise)
 - [X] add pulseaudio slider to waybar
 - [ ] clean up config files, env variables, structure etc
     - [X] put ```install_scripts/*.lst``` files in their own directory ("lists" or sth)
@@ -30,7 +28,7 @@
 - [X] update README.md to reflect my repo, not the ProjectHyDE one
     - [ ] populate it
 
-- [ ] clean up and make logs uniform (printing format)
+- [X] clean up and make logs uniform (printing format)
 
 ## realtime_audio.sh
 
@@ -38,8 +36,8 @@
 
 ## theme files 
 
-- [ ] add the themes as archives
-- [ ] repackage the themes after chmod -x'ing all the files (as they dont need to be executable)
+- [X] add the themes as archives
+- [X] repackage the themes after chmod -x'ing all the files (as they dont need to be executable)
 
 ## sddm
 
@@ -47,6 +45,6 @@
 
 ## maintenance script
 
-- [ ] add maintenance script to lib/hyde/
-- [ ] add logging to it
+- [X] add maintenance script to lib/hyde/
+- [X] add logging to it
 
