@@ -2,6 +2,13 @@
 
 This is my fork of the HyDE dotfiles for hyprland. This file tries to explain how HyDE works as well as how to customize it.
 
+## Installation
+
+The installation script ```install.sh``` runs most of the scripts in ```install_scripts/```, so if you want to check what is happening durin installation, that should be the place to start looking.\
+In the ```install_scripts/lists/``` directory you find lists of files, packages and themes that will be installed.\
+Make sure to check out packages.lst, which contains a list of packages that will be installed from ```core``` and ```extra``` and, if not available there, from the AUR.\
+You should review and most certainly tweak this list to meet your needs.
+
 ## Log guideline
 
 ```print_log -sec "SectionName" type (-info, -err, -warn)```
