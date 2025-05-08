@@ -9,6 +9,10 @@ In the ```install_scripts/lists/``` directory you find lists of files, packages 
 Make sure to check out packages.lst, which contains a list of packages that will be installed from ```core``` and ```extra``` and, if not available there, from the AUR.\
 You should review and most certainly tweak this list to meet your needs.
 
+> [!CAUTION]
+> Do *not* use tabs to seperate package names from commented descriptions.
+> Otherwise the packges won't be found.
+
 ## Log guideline
 
 ```print_log -sec "SectionName" type (-info, -err, -warn)```
