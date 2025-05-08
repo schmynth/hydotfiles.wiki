@@ -48,3 +48,6 @@
 - [X] add maintenance script to lib/hyde/
 - [X] add logging to it
 
+## waybar modules
+
+- [ ] add waybar module for video conversion as suggested by this youtube video
