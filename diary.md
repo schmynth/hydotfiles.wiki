@@ -6,7 +6,7 @@
   - [Peripherals ](#peripherals-)
     - [nuphy air75](#nuphy-air75)
     - [wacom tablet](#wacom-tablet)
-  - [Desktop ](#desktop-)
+  - [Gnome Desktop ](#gnome-desktop-)
     - [country flags as keyboard layout indicator:](#country-flags-as-keyboard-layout-indicator)
     - [screen brightness](#screen-brightness)
     - [.desktop files](#desktop-files)
@@ -25,6 +25,7 @@
     - [Environment Variables](#environment-variables)
     - [Shell Configuration](#shell-configuration)
     - [fstab](#fstab)
+      - [structure](#structure)
     - [hidden files (no dot):](#hidden-files-no-dot)
     - [copy over ssh](#copy-over-ssh)
     - [best practice](#best-practice)
@@ -36,9 +37,10 @@
       - [ale](#ale)
   - [Hyprland](#hyprland)
     - [wallpapers:](#wallpapers)
-    - [Launcher](#launcher)
-    - [blue light filter](#blue-light-filter-flux)
-    - [theming](#theming)
+    - [gtk dark theme](#gtk-dark-theme)
+    - [launcher](#launcher)
+      - [theming](#theming)
+    - [blue light filter (flux)](#blue-light-filter-flux)
 
 
 ## Tools <a name = "tools"></a>
@@ -239,9 +241,25 @@ in .zshrc:
 
 ### fstab
 
+#### structure
+
+The structure of fstab is the following:\
+`<device>`    `<dir>`   `<type>`  `<options>` `<dump>`    `<fsck>`
+
+`<device>:` Path to the device (network or local /dev path)\
+`<dir>:` Directory to mount the device into\
+`<type>:` for local devices: file system, for remote devices: share type (nfs, samba etc.)\
+`<options>:` comma-separated list.
+  - `nofail`: continue booting when mounting of device fails
+  - ```_netdev```: ensures mounting is not attempted before network is up and running
+
+`<dump>:` typically 0\
+`<fsck>:` sets the order for file system checks at boot time. For the root device it should be 1. For other partitions it should be 2, or 0 to disable checking.\
+
+
 nas mounten: (fstab) (Manjaro)
 
-    192.168.178.35:/nas 		/home/sebastian/NAS 	nfs 	defaults 	0 	0
+    192.168.178.35:/nas 		/home/sebastian/NAS 	nfs 	defaults,_netdev 	0 	0
 
 Arch:
     192.168.178.35:/nas   /home/sebastian/NAS   nfs   defaults,timeo=900,retrans=5,_netdev  0 0
