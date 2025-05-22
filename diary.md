@@ -284,6 +284,13 @@ Das Passwort von pi (user) auf dem Server (RPi) muss eingegeben werden.
 
 Software von Drittanbietern in /opt installieren
 
+### Troubleshooting
+
+#### yay
+
+Wenn yay nicht updaten kann, weil keine git-Repositories gefunden werden:
+`rm -rf ~/.cache/yay/*`
+
 
 
 ## pacman
