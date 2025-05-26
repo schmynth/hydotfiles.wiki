@@ -233,11 +233,18 @@ in .zshrc:
 
     export VARNAME="variable" # (ohne space geht auch ohne "")
 
+oder in .zshenv
+
 ### Shell Configuration
 
 .zshrc aktualisiert? Mach:
 
     source .zshrc 
+
+### disks
+
+Um den Zustand von nvme drives zu prüfen: `sudo pacman -S nvme-cli`\
+Dann `nvme smart-log /dev/nvme0` je nach device name.
 
 ### fstab
 
