@@ -30,6 +30,10 @@
 
 - [X] clean up and make logs uniform (printing format)
 
+## Mounting drives
+
+- [ ] add fstab
+
 ## realtime_audio.sh
 
 - [X] add service for pipewire quantum and fs settings similar to max-user-watches
