@@ -15,7 +15,7 @@
 - [X] show language in waybar
 - [X] Style lockscreen
 - [X] back and forward with mouse buttons in dolphin, works on baremetal...
-- [ ] add my .zshrc config to repo
+- [X] add my .zshrc config to repo (Did not do that since it is probably a bad idea)
 - [X] fix waybar blurred background when changing wallpaper
 - [X] analyze install.sh script
     - script is safe
