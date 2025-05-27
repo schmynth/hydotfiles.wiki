@@ -15,6 +15,12 @@ You should review and most certainly tweak this list to meet your needs.
 
 ## Log guideline
 
+### output location
+
+The logs are saved to `.cache/hyde/logs`.
+
+### printing logs
+
 ```print_log -sec "SectionName" type (-info, -err, -warn)```
 
 white when just printing info
@@ -50,6 +56,11 @@ When the theme is changed, ```${scrDir}/wallbash.sh``` is executed. That invokes
 ### Wallpapers
 
 Wallpapers are stored in ```.config/hyde/themes/[theme name]/wallpapers``` on a per theme basis. Drop your wallpapers where you think fit.
+
+### Icons
+
+In order to change the icon theme in the theme repo, put it in `Source/arcs/Icon_{IconThemeName}.tar.gz.
+The prefix `Icon_` is important! After that, reference that archive in `Config/.config/hyde/themes/{ThemeName}/hypr.theme` after `$ICON_THEME = ` without prefix and extension.
 
 ### sddm
 
