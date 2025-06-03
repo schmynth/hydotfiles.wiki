@@ -59,7 +59,7 @@ Wallpapers are stored in ```.config/hyde/themes/[theme name]/wallpapers``` on a 
 
 ### Icons
 
-In order to change the icon theme in the theme repo, put it in `Source/arcs/Icon_{IconThemeName}.tar.gz.
+In order to change the icon theme in the theme repo, put it in `Source/arcs/Icon_{IconThemeName}.tar.gz`.
 The prefix `Icon_` is important! After that, reference that archive in `Config/.config/hyde/themes/{ThemeName}/hypr.theme` after `$ICON_THEME = ` without prefix and extension.
 
 ### sddm
