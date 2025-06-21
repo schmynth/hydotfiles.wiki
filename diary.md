@@ -401,3 +401,22 @@ cp themes/<your-selected-theme> ~/.local/share/rofi/themes/
 
     yay -S hyprshade
     hyprshade on blue-light-filter
+
+## server and network
+
+### ssh
+
+To login over ssh:
+`ssh username@serverip
+
+### Troubleshooting
+
+#### nfs shares
+
+If you get the error `mount.nfs: Stale file handle`:
+
+unexport every share with:\
+`exportfs -ua`
+
+then reexport every share with:\
+`exportfs -a`
