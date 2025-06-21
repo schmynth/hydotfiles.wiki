@@ -407,7 +407,7 @@ cp themes/<your-selected-theme> ~/.local/share/rofi/themes/
 ### ssh
 
 To login over ssh:
-`ssh username@serverip
+`ssh username@serverip`
 
 ### Troubleshooting
 
