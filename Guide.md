@@ -30,6 +30,11 @@ blue when doing something
 
 ## Config Files
 
+### zsh
+
+Environment variables are set in\
+`~/.zshenv`
+
 ### Hyprland
 
 Boilerplate file: ```~/.local/share/hyde/hyprland.conf```\
