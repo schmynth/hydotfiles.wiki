@@ -24,11 +24,14 @@
   - [general linux tips](#general-linux-tips)
     - [Environment Variables](#environment-variables)
     - [Shell Configuration](#shell-configuration)
+    - [disks](#disks)
     - [fstab](#fstab)
       - [structure](#structure)
     - [hidden files (no dot):](#hidden-files-no-dot)
     - [copy over ssh](#copy-over-ssh)
     - [best practice](#best-practice)
+    - [Troubleshooting](#troubleshooting)
+      - [yay](#yay)
   - [pacman](#pacman)
     - [update mirrors](#update-mirrors)
     - [tipps and tricks](#tipps-and-tricks)
@@ -41,6 +44,10 @@
     - [launcher](#launcher)
       - [theming](#theming)
     - [blue light filter (flux)](#blue-light-filter-flux)
+  - [server and network](#server-and-network)
+    - [ssh](#ssh)
+    - [Troubleshooting](#troubleshooting-1)
+      - [nfs shares](#nfs-shares)
 
 
 ## Tools <a name = "tools"></a>

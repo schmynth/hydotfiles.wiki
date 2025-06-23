@@ -1,3 +1,27 @@
+- [My fork of HyDE](#my-fork-of-hyde)
+  - [Installation](#installation)
+  - [Log guideline](#log-guideline)
+    - [output location](#output-location)
+    - [printing logs](#printing-logs)
+- [Config Guide](#config-guide)
+  - [Config Files](#config-files)
+    - [zsh](#zsh)
+    - [Hyprland](#hyprland)
+  - [Themes](#themes)
+    - [Wallpapers](#wallpapers)
+    - [Icons](#icons)
+    - [sddm](#sddm)
+    - [waybar](#waybar)
+    - [nwg-dock (schmynth)](#nwg-dock-schmynth)
+    - [Cursor](#cursor)
+    - [Hyprlock](#hyprlock)
+    - [Rofi menus](#rofi-menus)
+    - [dunst](#dunst)
+  - [zsh](#zsh-1)
+- [Questions](#questions)
+- [Hyde file structure](#hyde-file-structure)
+
+
 # My fork of HyDE
 
 This is my fork of the HyDE dotfiles for hyprland. This file tries to explain how HyDE works as well as how to customize it.
@@ -164,6 +188,7 @@ Config files:
 ```
 
 # Hyde file structure
+```
 .
 ├── dotfiles
 ├── hydotfiles.wiki
@@ -296,6 +321,7 @@ Config files:
 │       ├── nightTab_config.json
 │       └── tittu.face.icon
 └── structure
+```
 
 11 directories, 121 files
 
