@@ -84,6 +84,10 @@ When the theme is changed, ```${scrDir}/wallbash.sh``` is executed. That invokes
 
 However, the files in the themes themselves have precedence over `~/.local/share/hyde/wallbash/theme`.
 So if you want to add a btop theme to your theme, add it to the theme itself, so that it is in `~/.config/hyde/themes/[Theme Name]`
+
+That's probably why themeing waybar did not work as expected.!!?
+
+
 ### Wallpapers
 
 Wallpapers are stored in ```.config/hyde/themes/[theme name]/wallpapers``` on a per theme basis. Drop your wallpapers where you think fit.
