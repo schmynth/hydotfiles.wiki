@@ -55,3 +55,7 @@
 ## waybar modules
 
 - [ ] add waybar module for video conversion as suggested by this youtube video
+
+## wiki
+
+- [ ] update index with vscode
