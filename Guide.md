@@ -83,7 +83,8 @@ The themes are sourced from project HyDE github repo. They are cloned to ```~/.c
 When the theme is changed, ```${scrDir}/wallbash.sh``` is executed. That invokes the scripts specified in the .dcol template files in ```~/.local/share/hyde/wallbash/theme```. For example: waybar.dcol tells wallbash to run wbarconfgen.sh.
 
 However, the files in the themes themselves have precedence over `~/.local/share/hyde/wallbash/theme`.
-So if you want to add a btop theme to your theme, add it to the theme itself, so that it is in `~/.config/hyde/themes/[Theme Name]`
+So if you want to add a btop theme to your theme, add it to the theme itself, so that it is in `~/.config/hyde/themes/[Theme Name]`.
+IMPOTANT: there has to be at least a dummy `btop.dcol` (or `{name}.dcol`) file in `.local/share/hyde/wallbash/theme/` for `themepatcher.sh` to copy over the `btop.theme` file!
 
 That's probably why themeing waybar did not work as expected.!!?
 
