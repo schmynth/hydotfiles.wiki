@@ -42,6 +42,8 @@
 
 - [X] add the themes as archives
 - [X] repackage the themes after chmod -x'ing all the files (as they dont need to be executable)
+- [ ] add theme files for newsboat
+- [ ] add theme files for nwg-dock
 
 ## sddm
 
