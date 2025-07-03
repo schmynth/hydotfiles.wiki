@@ -6,7 +6,6 @@
 
 ## config files
 
-- [ ] add virtual surround sink configuration
 
 ## Mounting drives
 
@@ -20,8 +19,8 @@
 
 - [X] add the themes as archives
 - [X] repackage the themes after chmod -x'ing all the files (as they dont need to be executable)
-- [ ] add theme files for newsboat
-- [ ] add theme files for nwg-dock
+- [X] add theme files for newsboat
+- [X] add theme files for nwg-dock
 
 ## sddm
 
@@ -68,3 +67,7 @@
 
 - [X] add maintenance script to lib/hyde/
 - [X] add logging to it
+
+## config files
+
+- [X] add virtual surround sink configuration
