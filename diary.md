@@ -253,6 +253,14 @@ oder in .zshenv
 Um den Zustand von nvme drives zu prüfen: `sudo pacman -S nvme-cli`\
 Dann `nvme smart-log /dev/nvme0` je nach device name.
 
+#### raid
+
+To manage raid disks, use `mdadm` (short for 'multiple disk administration).  
+
+Example:  
+
+`mdadm --create /dev/md/<Label> --level=<RAID-Level> --raid-devices=<Anzahl der physischen Partitionen im Array> /dev/sdX1 /dev/sdY1`  
+
 ### fstab
 
 #### structure
