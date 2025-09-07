@@ -416,6 +416,15 @@ cp themes/<your-selected-theme> ~/.local/share/rofi/themes/
 To login over ssh:
 `ssh username@serverip`
 
+### nfs share / NAS
+
+To export a directory as an nfs share:  
+`sudo vim /etc/exports`  
+
+In that file:  
+`/path/to/dir *(rw,all_squash,insecure,async,no_subtree_check,anonuid=1000,anongid=1000)`  
+
+
 ### Troubleshooting
 
 #### nfs shares
