@@ -50,6 +50,7 @@
       - [nfs shares](#nfs-shares)
 
 
+
 ## Tools <a name = "tools"></a>
 
 Fullscreen hotkey terminal:<br>
@@ -444,3 +445,8 @@ unexport every share with:\
 
 then reexport every share with:\
 `exportfs -a`
+
+## udev
+
+For detailed info on udev visit this [guide](https://www.reactivated.net/writing_udev_rules.html#terminology)
+
