@@ -449,5 +449,15 @@ then reexport every share with:\
 
 ## udev
 
-For detailed info on udev visit this [guide](https://www.reactivated.net/writing_udev_rules.html#terminology)
+For detailed info on udev visit this [guide](https://www.reactivated.net/writing_udev_rules.html#terminology).
+
+However, it is a little outdated, so refer to arch wiki as well. Commands below are taken from arch wiki.  
+To find out a device path in /sys for rule writing, use the following command:  
+`udevadm info --query=path --name=/dev/video2`  
+with the path to the device node instead of `/dev/video2`  
+
+The following command lists info about the device useful for writing rules:  
+`udevadm info --attribute-walk --path=$(udevadm info --query=path --name=/dev/video2)`  
+
+
 
