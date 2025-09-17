@@ -88,6 +88,13 @@ IMPOTANT: there has to be at least a dummy `btop.dcol` (or `{name}.dcol`) file i
 
 That's probably why themeing waybar did not work as expected.!!?
 
+### Cache
+
+In `~/.cache/hyde/` cached files are saved. There are cached theme files like wallpaper thumbnails that are needed for the rofi theme and wallpaper selection menus.  
+To regenerate the full cache for each theme, you can run `swwwallcache.sh -f`.  
+
+This does not answer, why sometimes the cached images disappear, but it is a better fix for now than selecting each wallpaper and theme to get them back.
+
 
 ### Wallpapers
 
