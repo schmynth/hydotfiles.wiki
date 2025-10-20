@@ -181,9 +181,15 @@ Beim neueren mpk plus allerdings nicht nötig.
 - Bitwig aus aur installieren
 - threadirqs kernel parameter hinzufügen in grub, dann:<br>
 
-        grub-mkconfig -o /boot/grub/grub.cfg
+- mit cpupower-gui auf performance stellen<br>  
+- hyperthreading deaktivieren:
+    ```echo off | sudo tee /sys/devices/system/cpu/smt/control```  
+- try using the rtirq script and configure according to guide on the [github page](https://github.com/rncbc/rtirq)  
+
+To monitor pipewire use ```pw-top```.  
 
 - mit cpupower-gui auf performance stellen<br>
+
 
 ___	
 yabridge wine vst gui aktualisiert nicht? 
