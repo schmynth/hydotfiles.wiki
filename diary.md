@@ -65,7 +65,8 @@ Ordner synchronisieren:
 
     rsync -az source destination
 
-### CPU Governor steuern:
+### CPU Governor steuern  
+
 **cpupower-gui** 	Programm um Performance governor zu steuern
 
 **cpufrequtils**	Programm um CPU Frequenz zu printen
@@ -107,7 +108,7 @@ To change projection of Wacom tablet issue:
 
 ## Gnome Desktop
 
-### country flags as keyboard layout indicator:
+### country flags as keyboard layout indicator  
 
 	yay -S x11-keyboard-flags
     sudo x11-keyboard-flags
@@ -162,7 +163,7 @@ Also eine andere ausprobieren:
 
     alsamixer -c 1 (card no. 1)
 
-### midi settings:
+### midi settings  
 
 Jack midi driver -> none
 
@@ -301,7 +302,7 @@ Arch:
     192.168.178.35:/nas   /home/sebastian/NAS   nfs   defaults,timeo=900,retrans=5,_netdev  0 0
     server-address:/folder  mountpoint
 
-### hidden files (no dot):
+### hidden files (no dot)  
 
 hide files without renaming them:
 
