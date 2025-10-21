@@ -179,8 +179,6 @@ Beim neueren mpk plus allerdings nicht nötig.
 - threadirqs kernel parameter hinzufügen in grub
 - mit cpupower-gui auf performance stellen<br>  
 - try using the rtirq script and configure according to guide on the [github page](https://github.com/rncbc/rtirq)  
-    - probably enough to do a ```rtirq start```  
-    if not:  
     - do a ```echo $(cat /proc/interrupts) > ~/interrupts```
     - search this file for "snd" and locate soundcard
     - input the beginning of the name into ```/etc/rtirq/rtirq.conf``` after ```IRQ_NAME_LIST="```
