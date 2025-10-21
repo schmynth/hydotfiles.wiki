@@ -40,7 +40,7 @@
         - [plugins](#plugins)
             - [ale](#ale)
     - [Hyprland](#hyprland)
-        - [wallpapers:](#wallpapers:)
+        - [wallpapers  ](#wallpapers-)
         - [gtk dark theme](#gtk-dark-theme)
         - [launcher](#launcher)
             - [theming](#theming)
@@ -384,7 +384,7 @@ To list all open windows (to find out the name or class):
     
     hyprctl clients
 
-### wallpapers:
+### wallpapers  
 
     sudo pacman -S hyprpaper
     yay -S waypaper
