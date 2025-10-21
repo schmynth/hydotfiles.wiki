@@ -1,76 +1,77 @@
-    - [Tools <a name = "tools"></a>](<#tools-<a-name-=-"tools"></a>>)
-        - [CPU Governor steuern:<br>](<#cpu-governor-steuern:<br>>)
-    - [Peripherals <a name = "peripherals"></a>](<#peripherals-<a-name-=-"peripherals"></a>>)
-        - [nuphy air75](<#nuphy-air75>)
-        - [wacom tablet](<#wacom-tablet>)
-    - [Gnome Desktop <a name = "desktop"></a>](<#gnome-desktop-<a-name-=-"desktop"></a>>)
-        - [country flags as keyboard layout indicator:](<#country-flags-as-keyboard-layout-indicator:>)
-        - [screen brightness](<#screen-brightness>)
-        - [.desktop files](<#.desktop-files>)
-        - [Install cursors](<#install-cursors>)
-        - [icons von Overview search entfernen (zb vst plugins)](<#icons-von-overview-search-entfernen-(zb-vst-plugins)>)
-    - [Pro Audio](<#pro-audio>)
-        - [alsa](<#alsa>)
-        - [midi settings:](<#midi-settings:>)
-        - [Midi Controller](<#midi-controller>)
-        - [Realtime Audio](<#realtime-audio>)
-        - [Bitwig](<#bitwig>)
-    - [grub <a name = "grub"></a>](<#grub-<a-name-=-"grub"></a>>)
-    - [Gaming](<#gaming>)
-    - [Wine](<#wine>)
-    - [general linux tips](<#general-linux-tips>)
-        - [Environment Variables](<#environment-variables>)
-        - [Shell Configuration](<#shell-configuration>)
-        - [disks](<#disks>)
-            - [raid](<#raid>)
-        - [fstab](<#fstab>)
-            - [structure](<#structure>)
-        - [hidden files (no dot):](<#hidden-files-(no-dot):>)
-        - [copy over ssh](<#copy-over-ssh>)
-        - [best practice](<#best-practice>)
-        - [Troubleshooting](<#troubleshooting>)
-            - [yay](<#yay>)
-    - [pacman](<#pacman>)
-        - [update mirrors](<#update-mirrors>)
-        - [tipps and tricks](<#tipps-and-tricks>)
-    - [vim](<#vim>)
-        - [plugins](<#plugins>)
-            - [ale](<#ale>)
-    - [Hyprland](<#hyprland>)
-        - [wallpapers:](<#wallpapers:>)
-        - [gtk dark theme](<#gtk-dark-theme>)
-        - [launcher](<#launcher>)
-            - [theming](<#theming>)
-        - [blue light filter (flux)](<#blue-light-filter-(flux)>)
-    - [server and network](<#server-and-network>)
-        - [ssh](<#ssh>)
-        - [nfs share / NAS](<#nfs-share-/-nas>)
-        - [Troubleshooting](<#troubleshooting>)
-            - [nfs shares](<#nfs-shares>)
-    - [udev](<#udev>)
+    - [Tools](#tools)
+        - [CPU Governor steuern:](#cpu-governor-steuern:)
+    - [Peripherals](#peripherals)
+        - [nuphy air75](#nuphy-air75)
+        - [wacom tablet](#wacom-tablet)
+    - [Gnome Desktop](#gnome-desktop)
+        - [country flags as keyboard layout indicator:](#country-flags-as-keyboard-layout-indicator:)
+        - [screen brightness](#screen-brightness)
+        - [.desktop files](#.desktop-files)
+        - [Install cursors](#install-cursors)
+        - [icons von Overview search entfernen (zb vst plugins)](#icons-von-overview-search-entfernen-(zb-vst-plugins))
+    - [Pro Audio](#pro-audio)
+        - [alsa](#alsa)
+        - [midi settings:](#midi-settings:)
+        - [Midi Controller](#midi-controller)
+        - [Realtime Audio](#realtime-audio)
+        - [Bitwig](#bitwig)
+    - [grub](#grub)
+    - [Gaming](#gaming)
+    - [Wine](#wine)
+    - [general linux tips](#general-linux-tips)
+        - [Environment Variables](#environment-variables)
+        - [Shell Configuration](#shell-configuration)
+        - [disks](#disks)
+            - [raid](#raid)
+        - [fstab](#fstab)
+            - [structure](#structure)
+        - [hidden files (no dot):](#hidden-files-(no-dot):)
+        - [copy over ssh](#copy-over-ssh)
+        - [best practice](#best-practice)
+        - [Troubleshooting](#troubleshooting)
+            - [yay](#yay)
+    - [pacman](#pacman)
+        - [update mirrors](#update-mirrors)
+        - [tipps and tricks](#tipps-and-tricks)
+    - [vim](#vim)
+        - [plugins](#plugins)
+            - [ale](#ale)
+    - [Hyprland](#hyprland)
+        - [wallpapers:](#wallpapers:)
+        - [gtk dark theme](#gtk-dark-theme)
+        - [launcher](#launcher)
+            - [theming](#theming)
+        - [blue light filter (flux)](#blue-light-filter-(flux))
+    - [server and network](#server-and-network)
+        - [ssh](#ssh)
+        - [nfs share / NAS](#nfs-share-/-nas)
+        - [Troubleshooting](#troubleshooting)
+            - [nfs shares](#nfs-shares)
+    - [udev](#udev)
 
-## Tools <a name = "tools"></a>
 
-Fullscreen hotkey terminal:<br>
+## Tools
+
+Fullscreen hotkey terminal:
 **ddterm** gnome extension
 
 
-tool um Platz zu schaffen:<br>
-**ncdu**<br>
+tool um Platz zu schaffen:
+**ncdu**
 
-Ordner synchronisieren:<br>
-**rsync**<br>
+Ordner synchronisieren:
+**rsync**
 
     rsync -az source destination
 
-### CPU Governor steuern:<br>
-**cpupower-gui** 	Programm um Performance governor zu steuern<br>
+### CPU Governor steuern:
+**cpupower-gui** 	Programm um Performance governor zu steuern
 
-**cpufrequtils**	Programm um CPU Frequenz zu printen<br>
+**cpufrequtils**	Programm um CPU Frequenz zu printen
 
 	cpufreq-info
 
-## Peripherals <a name = "peripherals"></a>
+## Peripherals
 
 ### nuphy air75
 
@@ -78,8 +79,8 @@ Um FN+Fx als F Key zu benutzen:
 
     sudo bash -c "echo 0 > /sys/module/hid_apple/parameters/fnmode" 
 
-(Schreibt eine 0 in die angegebene Datei. Danach funktionieren die Fn+F Kombinationen und es kann sogar mit Fn+Tab+f umgeschaltet werden.)<br>
-Um das permanent zu machen:<br>
+(Schreibt eine 0 in die angegebene Datei. Danach funktionieren die Fn+F Kombinationen und es kann sogar mit Fn+Tab+f umgeschaltet werden.)
+Um das permanent zu machen:
 
 Datei erstellen:
 
@@ -103,7 +104,7 @@ To change projection of Wacom tablet issue:
     HEAD-0-> Monitor 0
 
 
-## Gnome Desktop <a name = "desktop"></a>
+## Gnome Desktop
 
 ### country flags as keyboard layout indicator:
 
@@ -133,7 +134,7 @@ Beispiel matlab.desktop
 
 ### Install cursors
 
-extract to ~/.icons<br>
+extract to ~/.icons
 
 auch für Flatpak ändern:
 
@@ -177,7 +178,7 @@ Beim neueren mpk plus allerdings nicht nötig.
 - user zu audio und realtime groups hinzufügen
 - Bitwig aus aur installieren
 - threadirqs kernel parameter hinzufügen in grub
-- mit cpupower-gui auf performance stellen<br>  
+- mit cpupower-gui auf performance stellen  
 - try using the rtirq script and configure according to guide on the [github page](https://github.com/rncbc/rtirq)  
     - probably enough to do a ```rtirq start```  
     if not:  
@@ -187,7 +188,7 @@ Beim neueren mpk plus allerdings nicht nötig.
 - try disabling smt ("simultaneous multithreading") and check performance  
     On some processors that helps, on others it makes things worse.  
     ```echo off | sudo tee /sys/devices/system/cpu/smt/control```  
-- mit cpupower-gui auf performance stellen<br>
+- mit cpupower-gui auf performance stellen
 
 To monitor pipewire use ```pw-top```.  
 
@@ -202,12 +203,12 @@ yabridge wine vst gui aktualisiert nicht?
 
 ### Bitwig
 
-plugins alle individuell sandboxen<br>
+plugins alle individuell sandboxen
 
 Bitwig findet plugins nicht? ->	Lösche vst meta data in /home/sebastian/.BitwigStudio/cache
 
 
-## grub <a name = "grub"></a>
+## grub
 
 Arch grub config aktualisieren:
 
@@ -331,11 +332,11 @@ Wenn yay nicht updaten kann, weil keine git-Repositories gefunden werden:
 
 ### update mirrors
 
-Arch pacman mirrorlists:<br>
-1. https://archlinux.org/mirrorlist/    Mirrorlist für DE erstellen und zb als ~/full-mirrorlist speichern<br>
-2. alle in der liste unkommentieren:  	sed -i 's/#Server/Server/g' ~/full-mirrorlist<br>
-3. Nach Geschwindigkeit sortieren:	rankmirrors ~/full-mirrorlist > ~/ranked-mirrors<br>
-4. /etc/pacman.d/mirrorlist durch ranked-mirros Inhalt ersetzen<br>
+Arch pacman mirrorlists:  
+1. https://archlinux.org/mirrorlist/    Mirrorlist für DE erstellen und zb als ~/full-mirrorlist speichern
+2. alle in der liste unkommentieren:  	sed -i 's/#Server/Server/g' ~/full-mirrorlist
+3. Nach Geschwindigkeit sortieren:	rankmirrors ~/full-mirrorlist > ~/ranked-mirrors
+4. /etc/pacman.d/mirrorlist durch ranked-mirros Inhalt ersetzen  
 
 oder einfach reflector benutzen:
 
