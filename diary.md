@@ -179,17 +179,21 @@ Beim neueren mpk plus allerdings nicht nötig.
 - realtime-privileges installieren
 - user zu audio und realtime groups hinzufügen
 - Bitwig aus aur installieren
-- threadirqs kernel parameter hinzufügen in grub, dann:<br>
-
+- threadirqs kernel parameter hinzufügen in grub
 - mit cpupower-gui auf performance stellen<br>  
 - try using the rtirq script and configure according to guide on the [github page](https://github.com/rncbc/rtirq)  
     - do a ```echo $(cat /proc/interrupts) > ~/interrupts```
     - search this file for "snd" and locate soundcard
     - input the beginning of the name into ```/etc/rtirq/rtirq.conf``` after ```IRQ_NAME_LIST="```
+- try disabling smt ("simultaneous multithreading") and check performance  
+    On some processors that helps, on others it makes things worse.  
+    ```echo off | sudo tee /sys/devices/system/cpu/smt/control```  
+- mit cpupower-gui auf performance stellen<br>
 
 To monitor pipewire use ```pw-top```.  
 
-- mit cpupower-gui auf performance stellen<br>
+```rtcqs```[AUR] is a script for scanning the configuration and give suggestions for improvement.
+
 
 
 ___	
