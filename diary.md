@@ -182,9 +182,10 @@ Beim neueren mpk plus allerdings nicht nötig.
 - threadirqs kernel parameter hinzufügen in grub, dann:<br>
 
 - mit cpupower-gui auf performance stellen<br>  
-- hyperthreading deaktivieren:
-    ```echo off | sudo tee /sys/devices/system/cpu/smt/control```  
 - try using the rtirq script and configure according to guide on the [github page](https://github.com/rncbc/rtirq)  
+    - do a ```echo $(cat /proc/interrupts) > ~/interrupts```
+    - search this file for "snd" and locate soundcard
+    - input the beginning of the name into ```/etc/rtirq/rtirq.conf``` after ```IRQ_NAME_LIST="```
 
 To monitor pipewire use ```pw-top```.  
 
