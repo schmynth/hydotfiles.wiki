@@ -221,6 +221,8 @@ Bitwig findet plugins nicht? ->	Lösche vst meta data in /home/sebastian/.Bitwig
 [leslie] x42-whirl (x42)
     has to be built from source to get working gui  
     is lv2 only, so needs bridging in bitwig. -> use carla-rackfx. ildaeil does not expose parameters to host, carla does.  
+[pipe organ] aeolus (Arthur Benilov)
+[drum sequencer] Music Pattern Generator (Wouter Hisschemöller)
 
 
 ## grub
