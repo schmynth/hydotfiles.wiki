@@ -218,6 +218,9 @@ Bitwig findet plugins nicht? ->	Lösche vst meta data in /home/sebastian/.Bitwig
 [saturation/distortion] hamburger (Aviary Audio)  
 [keytracked filter] hammer & meißel (mrugalla)  
 [waveshaper] overdraw (unevens)  
+[leslie] x42-whirl (x42)
+    has to be built from source to get working gui  
+    is lv2 only, so needs bridging in bitwig. -> use carla-rackfx. ildaeil does not expose parameters to host, carla does.  
 
 
 ## grub
