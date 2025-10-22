@@ -175,23 +175,24 @@ Beim neueren mpk plus allerdings nicht nötig.
 
 ### Realtime Audio
 
-- pipewire installieren (alles aus den repos)
+- pipewire installieren (heutzutage standard)
 - config ändern (deutsches tutorial für ubuntu yt)
 - realtime-privileges installieren
 - user zu audio und realtime groups hinzufügen
-- Bitwig aus aur installieren
+- Bitwig aus aur installieren (nicht flatpak)
 - threadirqs kernel parameter hinzufügen in grub
 - mit cpupower-gui auf performance stellen  
-- try using the rtirq script and configure according to guide on the [github page](https://github.com/rncbc/rtirq)  
+- try disabling smt ("simultaneous multithreading") and check performance  
+    On some processors that helps, on others it makes things worse.  
+    ```echo off | sudo tee /sys/devices/system/cpu/smt/control```  
+    -> HUGE improvement on Ryzen 9 5950x!  
+- mit cpupower-gui auf performance stellen
+- (probably not necessary) try using the rtirq script and configure according to guide on the [github page](https://github.com/rncbc/rtirq)  
     - probably enough to do a ```rtirq start```  
     if not:  
     - do a ```echo $(cat /proc/interrupts) > ~/interrupts```
     - search this file for "snd" and locate soundcard
     - input the beginning of the name into ```/etc/rtirq/rtirq.conf``` after ```IRQ_NAME_LIST="```
-- try disabling smt ("simultaneous multithreading") and check performance  
-    On some processors that helps, on others it makes things worse.  
-    ```echo off | sudo tee /sys/devices/system/cpu/smt/control```  
-- mit cpupower-gui auf performance stellen
 
 To monitor pipewire use ```pw-top```.  
 
@@ -209,6 +210,14 @@ yabridge wine vst gui aktualisiert nicht?
 plugins alle individuell sandboxen
 
 Bitwig findet plugins nicht? ->	Lösche vst meta data in /home/sebastian/.BitwigStudio/cache
+
+### vst plugins
+
+#### try these
+
+[saturation/distortion] hamburger (Aviary Audio)  
+[keytracked filter] hammer & meißel (mrugalla)  
+[waveshaper] overdraw (unevens)  
 
 
 ## grub
