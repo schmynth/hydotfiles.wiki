@@ -162,7 +162,18 @@ dann:
 alsamixer nicht gefunden, obwohl alsa-utils installiert ist? Das bedeutet nur, dass die Soundkarte nicht gefunden wurde.\
 Also eine andere ausprobieren:
 
-    alsamixer -c 1 (card no. 1)
+```bash
+alsamixer -c 1 # (card no. 1)
+```
+
+Um die Lautstärke von card 0 auf ca 80% einzustellen:  
+
+```bash
+amixer -c 0 set "Line A" 122
+```
+0: card id  
+Line A: output name  
+122: volume in hex (0-127)  
 
 ### midi settings  
 
