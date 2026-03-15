@@ -284,11 +284,22 @@ in .zshrc:
 
 oder in .zshenv
 
+### default applications
+
+To set an application as default, run: 
+```bash
+xdg-settings set default-web-browser browser.desktop
+```   
+
+flatpak .desktop files are in `~/.local/share/flatpak/exports/share/applications/`
+
 ### Shell Configuration
 
 .zshrc aktualisiert? Mach:
 
-    source .zshrc 
+```bash
+source .zshrc 
+```
 
 ### disks
 
