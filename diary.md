@@ -68,11 +68,24 @@ Ordner synchronisieren:
 
 ### CPU Governor steuern  
 
-**cpupower-gui** 	Programm um Performance governor zu steuern
+**cpupower**:	Programm um Performance governor zu steuern
 
-**cpufrequtils**	Programm um CPU Frequenz zu printen
+Um den Governor zu ändern:  
 
-	cpufreq-info
+```bash
+cpupower frequency-set -g performance```   
+
+Power preference ändern:  
+
+```bash 
+cpupower frequency-set -b powersave```
+
+Boost an/aus:
+
+```bash
+cpupower set -t 1 # 1 for on, 0 for off
+```
+
 
 ## Peripherals
 
